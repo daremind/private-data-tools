@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Column Filter</title>
+<meta name="description" content="A free tool that makes a copy of a spreadsheet with only the columns you choose. It runs on your own computer, and your file is never uploaded.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#111814;--mut:#4d5a52;--field:#b8f0cf;--fink:#0c2417;--cell:#fff;--line:#c9d6ce;--btn:#0c2417;--btnink:#fff;--gone:#8fcfaa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1310;--ink:#eaf1ec;--mut:#a5b3aa;--field:#174730;--fink:#e3f7ea;--cell:#0e1310;--line:#35463c;--btn:#b8f0cf;--btnink:#0c2417;--gone:#2b6a49}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif}
+.in{max-width:1080px;margin:auto;padding:clamp(36px,6vw,76px) max(20px,4vw)}
+.hero{background:var(--field);color:var(--fink)}
+.hero .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:44px;align-items:center}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.06;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.01em;margin:0 0 20px}
+p{margin:0 0 16px;max-width:62ch}
+a{color:inherit}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);font-weight:650;text-decoration:none;border-radius:10px;padding:13px 24px;margin:8px 0 12px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.small{font-size:15px}
+.sheet{background:var(--cell);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 14px 34px #0003;font-size:14px}
+.sheet div{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1.3fr}
+.sheet span{padding:11px 12px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);white-space:nowrap;overflow:hidden}
+.sheet .h span{font-weight:650}.sheet .no{background:repeating-linear-gradient(135deg,var(--field) 0 7px,var(--gone) 7px 9px);color:var(--fink)}
+.sheet .b.no,.sheet div:not(.h) .no{color:transparent;user-select:none}
+@media(max-width:480px){.sheet{font-size:12px}.sheet span{padding:10px 7px}.sheet div{grid-template-columns:1.25fr 1fr 1fr 1fr}}
+.cap{margin:14px 0 0}
+ol{padding-left:24px;margin:0;max-width:66ch}li{margin-bottom:14px;padding-left:4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 64px}
+.rule{border-top:1px solid var(--line)}
+.mut{color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+  <div>
+    <h1>Share the spreadsheet, not the private columns</h1>
+    <p>Column Filter makes a copy of your Excel or CSV file with only the columns you tick. It runs on your own computer, so your file is never uploaded.</p>
+    <a class="btn" href="column-filter.html" download="column-filter.html">Download Column Filter</a>
+    <p class="small" style="margin:0">Free. One small file, with nothing to install and no account.</p>
+  </div>
+  <div aria-hidden="true">
+    <div class="sheet">
+      <div class="h"><span>☑ Name</span><span class="no">☐ Phone</span><span>☑ City</span><span class="no">☐ Notes</span></div>
+      <div><span>Maria Lopez</span><span class="no">.</span><span>Portland</span><span class="no">.</span></div>
+      <div><span>James Carter</span><span class="no">.</span><span>Denver</span><span class="no">.</span></div>
+      <div><span>陈小雨</span><span class="no">.</span><span>Seattle</span><span class="no">.</span></div>
+      <div><span>Aisha Khan</span><span class="no">.</span><span>Austin</span><span class="no">.</span></div>
+    </div>
+    <p class="cap small">Ticked columns go in the copy. The rest are left out. (Made-up names.)</p>
+  </div>
+</div></header>
+<main>
+<section><div class="in two">
+  <div>
+    <h2>How to use it</h2>
+    <ol>
+      <li>Click <strong>Download Column Filter</strong>. If your browser asks whether to allow downloads from this site, click <strong>Allow</strong>.</li>
+      <li>Open your Downloads folder and double-click <strong>column-filter.html</strong>. It opens in your browser. If your computer asks whether you want to open a file from the internet, click <strong>Open</strong>.</li>
+      <li>Choose your spreadsheet, then tick the columns that are OK to share.</li>
+      <li>Check the preview and click <strong>Save clean copy</strong>. The new file has “clean” added to its name, and your original stays as it was.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>Try it on a practice file first</h2>
+    <p>This small customer list is made up. Download it, choose it in Column Filter, and leave out the phone numbers and private notes.</p>
+    <p><a href="practice-file.xlsx" download="practice-file.xlsx">Download the practice file</a></p>
+    <h2 style="margin-top:36px">File in Google Sheets?</h2>
+    <p>Download it from Google Sheets first. Column Filter has the steps, with a picture of where to click.</p>
+  </div>
+</div></section>
+<section class="rule"><div class="in two">
+  <div>
+    <h2>See for yourself that it’s private</h2>
+    <p>Once you’ve downloaded Column Filter, turn off your Wi&#8209;Fi and use it. Everything still works, because nothing is sent anywhere.</p>
+  </div>
+  <div>
+    <h2>What it doesn’t do</h2>
+    <p>It leaves out whole columns. It doesn’t remove private details typed inside a column you keep, such as a phone number in a notes column. It points out some of these, but it can miss others, so read the preview before you share the copy.</p>
+    <p class="mut small">Works with .xlsx and .csv files on a computer with an up-to-date browser. Old .xls files and password-protected files need to be saved as a normal .xlsx first.</p>
+  </div>
+</div></section>
+</main>
+<footer class="rule"><div class="in" style="padding-block:28px"><a href="../">More private data tools</a></div></footer>
+</body>
+</html>

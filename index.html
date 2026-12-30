@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Data Tools</title>
+<meta name="description" content="Free, open source tools for working with your data on your own computer, so the private parts stay with you.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#111814;--mut:#4d5a52;--field:#b8f0cf;--fink:#0c2417;--cell:#fff;--line:#c9d6ce;--btn:#0c2417;--btnink:#fff;--gone:#8fcfaa}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1310;--ink:#eaf1ec;--mut:#a5b3aa;--field:#174730;--fink:#e3f7ea;--cell:#0e1310;--line:#35463c;--btn:#b8f0cf;--btnink:#0c2417;--gone:#2b6a49}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif}
+.in{max-width:1080px;margin:auto;padding:clamp(36px,6vw,76px) max(20px,4vw)}
+.hero{background:var(--field);color:var(--fink)}
+.hero .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:44px;align-items:center}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.06;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.01em;margin:0 0 20px}
+p{margin:0 0 16px;max-width:62ch}
+a{color:inherit}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);font-weight:650;text-decoration:none;border-radius:10px;padding:13px 24px;margin:8px 0 12px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.small{font-size:15px}
+.sheet{background:var(--cell);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 14px 34px #0003;font-size:14px}
+.sheet div{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1.3fr}
+.sheet span{padding:11px 12px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);white-space:nowrap;overflow:hidden}
+.sheet .h span{font-weight:650}.sheet .no{background:repeating-linear-gradient(135deg,var(--field) 0 7px,var(--gone) 7px 9px);color:var(--fink)}
+.sheet .b.no,.sheet div:not(.h) .no{color:transparent;user-select:none}
+@media(max-width:480px){.sheet{font-size:12px}.sheet span{padding:10px 7px}.sheet div{grid-template-columns:1.25fr 1fr 1fr 1fr}}
+.cap{margin:14px 0 0}
+ol{padding-left:24px;margin:0;max-width:66ch}li{margin-bottom:14px;padding-left:4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 64px}
+.rule{border-top:1px solid var(--line)}
+.mut{color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in" style="display:block">
+  <h1 style="max-width:16em">Work with your data and keep the private parts to yourself</h1>
+  <p style="margin:0">Free, open source tools that run on your own computer. You don’t need to know how to code.</p>
+</div></header>
+<main><div class="in">
+  <h2 style="margin-bottom:8px"><a href="column-filter/">Column Filter</a></h2>
+  <p>Make a copy of a spreadsheet with only the columns you choose, before you share it with someone or give it to an AI assistant.</p>
+  <p class="mut small" style="margin:0">Works with Excel and CSV files.</p>
+</div></main>
+</body>
+</html>
