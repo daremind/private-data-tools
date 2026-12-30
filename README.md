@@ -6,9 +6,10 @@ Free tools for working with your data on your own computer, so the private parts
 
 ### [Column Filter](column-filter/)
 
-Makes a copy of an Excel or CSV file with only the columns you choose. It's one HTML file that opens in your browser. It doesn't upload your file, and it works with Wi-Fi off.
+Makes a copy of an Excel or CSV file with only the columns you choose. Use it on the web page, or download the one HTML file and use it offline. It never uploads your file.
 
 - `column-filter/column-filter.html`: the tool
+- `column-filter/use/`: the same tool, opened straight from the web page
 - `column-filter/practice-file.xlsx`: a made-up customer list to try it on
 - `column-filter/index.html`: the download page
 

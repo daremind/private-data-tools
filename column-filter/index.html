@@ -19,6 +19,8 @@ h2{font-size:31px;line-height:1.2;letter-spacing:-.01em;margin:0 0 20px}
 p{margin:0 0 16px;max-width:62ch}
 a{color:var(--acc);text-underline-offset:3px}
 .btn{display:inline-block;background:#2b1a0e;color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:13px 24px;margin:8px 0 12px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}.go .btn{margin:0}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .small{font-size:17.5px}
 .sheet{background:var(--cell);color:var(--ink);border-radius:6px;overflow:hidden;font-size:17px}
@@ -38,9 +40,9 @@ ol{padding-left:24px;margin:0;max-width:66ch}li{margin-bottom:14px;padding-left:
 <header class="hero"><div class="in">
   <div>
     <h1>Share the spreadsheet, not the private columns</h1>
-    <p>Column Filter makes a copy of your Excel or CSV file with only the columns you tick. It runs on your own computer, so your file is never uploaded.</p>
-    <a class="btn" href="column-filter.html" download="column-filter.html">Download Column Filter</a>
-    <p class="small" style="margin:0">Free. One small file, with nothing to install and no account.</p>
+    <p>Column Filter makes a copy of your Excel or CSV file with only the columns you tick. Your file is never uploaded.</p>
+    <p class="go"><a class="btn" href="use/">Use it in your browser</a> <a class="btn alt" href="column-filter.html" download="column-filter.html">Download it to use offline</a></p>
+    <p class="small" style="margin:0">Free, with no account. It’s the same tool either way, and your file stays on your computer.</p>
   </div>
   <div aria-hidden="true">
     <div class="sheet">
@@ -58,8 +60,7 @@ ol{padding-left:24px;margin:0;max-width:66ch}li{margin-bottom:14px;padding-left:
   <div>
     <h2>How to use it</h2>
     <ol>
-      <li>Click <strong>Download Column Filter</strong>. If your browser asks whether to allow downloads from this site, click <strong>Allow</strong>.</li>
-      <li>Open your Downloads folder and double-click <strong>column-filter.html</strong>. It opens in your browser. If your computer asks whether you want to open a file from the internet, click <strong>Open</strong>.</li>
+      <li>Click <strong>Use it in your browser</strong>. Or download it, open your Downloads folder and double-click <strong>column-filter.html</strong>. If your computer asks whether you want to open a file from the internet, click <strong>Open</strong>.</li>
       <li>Choose your spreadsheet, then tick the columns that are OK to share.</li>
       <li>Check the preview and click <strong>Save clean copy</strong>. The new file has “clean” added to its name, and your original stays as it was.</li>
     </ol>
@@ -75,7 +76,8 @@ ol{padding-left:24px;margin:0;max-width:66ch}li{margin-bottom:14px;padding-left:
 <section class="rule"><div class="in two">
   <div>
     <h2>See for yourself that it’s private</h2>
-    <p>Once you’ve downloaded Column Filter, turn off your Wi&#8209;Fi and use it. Everything still works, because nothing is sent anywhere.</p>
+    <p>Open Column Filter either way, then turn off your Wi&#8209;Fi and use it. Everything still works, because your own browser does the work and nothing is sent anywhere.</p>
+    <p>The downloaded copy goes one step further: it never needs the internet at all.</p>
   </div>
   <div>
     <h2>What it doesn’t do</h2>
