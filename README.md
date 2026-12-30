@@ -16,4 +16,4 @@ It leaves out whole columns. It doesn't remove private details typed inside a co
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The Carlito font is under the [SIL Open Font License](fonts/LICENSE-Carlito.txt).
